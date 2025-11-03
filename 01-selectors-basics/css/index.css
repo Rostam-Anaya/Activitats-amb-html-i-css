@@ -1,0 +1,117 @@
+/* ---------- ESTILS GLOBALS ---------- */
+body {
+  background-color: #e9e6e4;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+/* ---------- ENCABEZADO ---------- */
+header {
+  background-color: #d9a29b;
+  text-align: center;
+  padding: 10px;
+}
+
+h1 {
+  color: #254c7c;
+  font-size: 2.5em;
+  text-transform: uppercase;
+}
+
+/* ---------- NAVEGACIÓ ---------- */
+nav {
+  background-color: #e7d8cf;
+  padding: 10px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline;
+  margin-right: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #187bcd;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- SECCIONS ---------- */
+section {
+  background-color: #ffe3c4;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+h2 {
+  background-color: #d9a29b;
+  color: #254c7c;
+  padding: 5px;
+}
+
+/* ---------- CLASSES I IDS ---------- */
+.important {
+  color: #c63b26;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+#principal {
+  color: #04b45f;
+  font-weight: bold;
+}
+
+/* ---------- SECCIÓ DESTACADA ---------- */
+.destacada {
+  background-color: #ffe3c4;
+}
+
+.destacada h2 {
+  text-align: center;
+}
+
+.destacada h3 {
+  background-color: #d9a29b;
+  color: #2a7ad1;
+  text-align: center;
+  font-style: italic;
+}
+
+/* ---------- ASIDE ---------- */
+aside {
+  background-color: #e7d8cf;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+aside h3 {
+  background-color: #d9a29b;
+  color: #2a7ad1;
+  font-style: italic;
+}
+
+/* ---------- PEU DE PÀGINA ---------- */
+footer {
+  background-color: #e7d8cf;
+  padding: 10px;
+  text-align: center;
+  font-size: 0.9em;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+footer #contacte {
+  color: #888;
+  font-style: italic;
+}
