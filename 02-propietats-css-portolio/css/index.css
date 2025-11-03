@@ -1,0 +1,297 @@
+/* ============================================
+          RESET I ESTILS BASE
+============================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  color: #334155;
+  background-color: #f0f4f8;
+  line-height: 1.6;
+}
+
+/* ============================================
+          CONTENIDOR GENERAL
+============================================ */
+.div.experiencia-item {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.5rem;
+  border-radius: 0.75rem;
+  background-color: #f8fafc;
+  border: 4px solid #93c5fd;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+div.experiencia-item h3 {
+  font-size: 1.4rem;
+  color: #000000;
+  margin-bottom: 0.4rem;
+}
+
+div.experiencia-item h3 + p {
+  font-size: 1rem;
+  color: #475569;
+  margin-bottom: 0.4rem;
+}
+
+div.experiencia-item em {
+  font-style: italic;
+  color: #64748b;
+}
+
+div.empresa ~ p {
+  font-size: 1rem;
+  color: #334155;
+  margin-bottom: 0.6rem;
+}
+
+/* ============================================
+          HEADER AMB IMATGE DE PERFIL
+============================================ */
+header {
+  text-align: center;
+  background-color: #edf4fc;
+  padding: 2rem;
+  border-radius: 1rem;
+  margin-bottom: 3rem;
+}
+
+header img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #93c5fd;
+  margin-bottom: 1rem;
+}
+
+#nom-principal {
+  font-size: 3rem;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.rol-professional {
+  font-size: 1.4rem;
+  color: #475569;
+  margin-bottom: 1rem;
+}
+
+header p {
+  font-size: 1.05rem;
+  color: #64748b;
+  margin-bottom: 0.6rem;
+}
+
+/* ============================================
+          CONTINGUT PRINCIPAL (MAIN)
+============================================ */
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* ============================================
+          SECCIONS GENERALS
+============================================ */
+section.seccio {
+  background-color: #f8fafc;
+  padding: 2rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+section.seccio > h2 {
+  font-size: 2rem;
+  color: #1e293b;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #cbd5e1;
+  padding-bottom: 0.5rem;
+}
+
+/* ============================================
+          SECCIÓ - SOBRE MI
+============================================ */
+section.sobre-mi p {
+  font-size: 1.05rem;
+  color: #334155;
+  margin-bottom: 0.8rem;
+}
+
+/* ============================================
+          HABILITATS
+============================================ */
+ul.habilitats-llista {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul.habilitats-llista li {
+  font-size: 1rem;
+  color: #334155;
+  margin-bottom: 0.6rem;
+  padding: 0.4rem 0.6rem;
+  border-radius: 0.3rem;
+}
+
+ul.habilitats-llista li.nivell-expert {
+  background-color: rgba(52, 152, 219, 0.1);
+}
+
+ul.habilitats-llista li.nivell-expert strong {
+  color: #3498db;
+}
+
+ul.habilitats-llista li.nivell-intermig {
+  background-color: rgba(52, 152, 219, 0.05);
+}
+
+ul.habilitats-llista li.nivell-intermig strong {
+  color: #2563eb;
+}
+
+ul.habilitats-llista li.nivell-basic {
+  background-color: rgba(241, 245, 249, 0.8);
+}
+
+ul.habilitats-llista li.nivell-basic strong {
+  color: #475569;
+}
+
+/* ============================================
+            PROJECTES
+============================================ */
+article.projecte {
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+article.projecte > h3 {
+  font-size: 1.6rem;
+  color: #2563eb;
+  margin-bottom: 0.8rem;
+}
+
+article.projecte img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  border: 2px solid #93c5fd;
+}
+
+article.projecte a[href] {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+article.projecte a[href]:hover {
+  text-decoration: underline;
+}
+
+article.projecte p {
+  font-size: 1rem;
+  color: #334155;
+  margin-bottom: 0.6rem;
+}
+
+article.projecte p strong {
+  color: #1e293b;
+}
+
+/* ============================================
+          EXPERIÈNCIA I FORMACIÓ
+============================================ */
+div.experiencia-item {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1rem 1rem 1rem;
+  border-radius: 0.75rem;
+  background-color: #f8fafc;
+  border-left: 4px solid #93c5fd;
+  border-right: 4px solid #93c5fd;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+div.experiencia-item h3 {
+  font-size: 1.4rem;
+  color: #000103;
+  margin-bottom: 0.4rem;
+}
+
+div.experiencia-item h3 + p {
+  font-size: 1rem;
+  color: #475569;
+  margin-bottom: 0.4rem;
+}
+
+div.experiencia-item em {
+  font-style: italic;
+  color: #64748b;
+}
+
+div.empresa ~ p {
+  font-size: 1rem;
+  color: #1e293b;
+  margin-bottom: 0.6rem;
+}
+
+/* ============================================
+        CONTACTE
+============================================ */
+footer.contacte {
+  text-align: center;
+  background-color: #edf4fc;
+  padding: 2rem;
+  border-radius: 1rem;
+  margin-top: 3rem;
+}
+
+footer.contacte h2 {
+  font-size: 1.6rem;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+footer.contacte > p {
+  color: #475569;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+footer.contacte .info-contacte {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+footer.contacte .info-contacte a,
+footer.contacte .info-contacte span {
+  font-size: 1rem;
+  color: #3498db;
+  text-decoration: none;
+}
+
+footer.contacte .info-contacte span {
+  color: #64748b;
+}
+
+footer.contacte a[href^='mailto:'] {
+  font-weight: 600;
+}
+
+footer.contacte a[href^='tel:'] {
+  font-weight: 600;
+}
